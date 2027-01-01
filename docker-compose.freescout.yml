@@ -39,7 +39,7 @@ services:
       retries: 20
 
   freescout:
-    image: nfrastack/freescout:2.2.23-alpine@sha256:1b22ddbc4f044ad838a885d091980554f9e9c477a006106bb3bca23f9728e5e9
+    image: nfrastack/freescout:2.2.31-alpine@sha256:d88d6a76e4ec9711bab1eb2e8fb2944f2281c07002e6bbac62e4980b4c343345
     depends_on:
       freescout-db:
         condition: service_healthy
